@@ -3,6 +3,7 @@
 Estudio desde primeros principios sobre si el hueco entre quien busca un objeto singular o descatalogado y quien lo tiene puede sostener un negocio.
 
 Cómo retomarlo sin la conversación original:
+0. `DECISIONES.md`: decisiones vigentes y siguiente paso (`paso0/`).
 1. `00-plan.md`: plan vigente, supuestos de partida y criterio de cierre por línea.
 2. `registro/decisiones.md`: qué ha cambiado y por qué, en orden.
 3. `registro/hallazgos.md`, `registro/supuestos.md` y `registro/preguntas-abiertas.md`: estado del conocimiento.

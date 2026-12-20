@@ -10,3 +10,4 @@
 - 2026-12-20 · Revisión adversarial v1: 30 hallazgos (5 altos). Informe v2 con correcciones (informe/correcciones-v1-v2.md). Se lanza la segunda revisión.
 - 2026-12-20 · Revisión adversarial v2: 18 hallazgos nuevos (2 altos) y 4 parciales de v1. Informe v3 con correcciones. Se lanza la verificación final.
 - 2026-12-20 · Verificación final de v3: APTO CON CORRECCIONES MENORES (1 media y 6 bajas). Las siete se aplicaron sin una nueva revisión: umbral del nicho recalculado con la tabla de horas del script, la inyección sin afirmar una tendencia, presupuesto, título, tarifas de ventas privadas, salvedad de BrowseComp y RGPD de la lista de espera. Informe final: informe/INFORME-FINAL.md.
+- 2026-12-20 · El promotor delega las decisiones. Tomadas D1–D8 (DECISIONES.md): proyecto lateral con tope de 1.500 €/3 meses; nicho de vajilla española descatalogada (Cartuja Pickman); paso 0 ya; pasos 1–2 condicionados a sus umbrales.
