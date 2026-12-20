@@ -1,6 +1,6 @@
-# Objetos singulares: ¿hay negocio? · Informe v2 (2026-12-20)
+# Objetos singulares: ¿hay negocio? · Informe v3 (2026-12-20)
 
-Estado: v3. Corrige la v1 tras la primera revisión adversarial (30 hallazgos, `correcciones-v1-v2.md`) y la v2 tras la segunda (18 hallazgos nuevos y 4 parciales, `correcciones-v2-v3.md`).
+Estado: **versión final**. Ha pasado por tres revisiones adversariales independientes: v1 con 30 hallazgos, v2 con 18 y la verificación final con 7. La verificación final dio «APTO CON CORRECCIONES MENORES» y las siete correcciones se han aplicado (`informe/revision-final-v3.md`). Los mapas de correcciones están en `informe/correcciones-*.md`.
 
 Marcas:
 - [V] fuente leída, con su fecha;
@@ -59,7 +59,7 @@ Las cifras salen del modelo de A3, donde **las horas por intento y la tasa de é
 **Lectura** [D]:
 - **Menos de 500 €:** el encargo con trabajo humano no cubre las horas. Solo podría hacerlo una variante casi automatizada con volumen alto, cuya demanda no está medida.
 - **500 a 10.000 €:** **marginal** [A3 §7]. Con cobro previo y un ticket de 2.000 € no llega a 15 €/h netos. Solo se acerca con tickets de unos 5.000 € y pericia en un nicho.
-- **Más de 10.000 €:** la cuenta sale sobre el papel, pero **no para este fundador** [A3 §7]. El hueco ya lo cubren asesores (5–15 %), ventas privadas y brókeres (1–5 %) [V-ext, A2 #15–17], y hay obligaciones de prevención del blanqueo (§2).
+- **Más de 10.000 €:** la cuenta sale sobre el papel, pero **no para este fundador** [A3 §7]. El hueco ya lo cubren asesores de arte (5–15 %), brókeres de coches (1–5 %) y ventas privadas de casas de subastas, con tarifa negociada y no publicada [V-ext, A2 #15–17], y hay obligaciones de prevención del blanqueo (§2).
 - La prima de reventa de la mayoría de juguetes retirados es baja [V-ext, A1-16/18]. Eso mide el precio de mercado, no lo que pagaría quien busca por encontrar el objeto, que no está medido (A3 §9).
 
 ### 1.3 Lo que podría sostenerse (hipótesis, no conclusiones)
@@ -102,7 +102,17 @@ Escala: con P = 25 €, s = 0,6 y compra al 16 %, ganar 20.000 € brutos al añ
 - 11.200 € de compras al año, con unos 5.600 € inmovilizados si la rotación es de unos 6 meses [S];
 - unos 4.500 € al año de coste en piezas que no se venden y se acumulan.
 
-[D] Con un fundador solo a tiempo parcial, el nicho solo encaja con **tickets por pieza de 40 € o más y una venta probable (s ≥ 0,4)**. Eso depende de cuántos compradores hay en lista de espera por referencia, **que es la variable decisiva y no está medida**. No se encontró un equivalente español de Replacements [D, ausencia en la búsqueda, F3c]. Si las piezas son antigüedades, entra el riesgo de prevención del blanqueo (§2).
+[D] Horas al año necesarias para 20.000 € brutos (script; compra al 16 % / al 30 %), frente a unas 800 h a tiempo parcial:
+
+| P \ s | 0,4 | 0,6 | 0,8 |
+|---|---|---|---|
+| 25 € | 2.056 / no rentable | 1.147 / 2.248 | 860 / 1.269 |
+| 40 € | 1.142 / 12.333 | 657 / 1.194 | 498 / 710 |
+| 80 € | 523 / 3.083 | 308 / 531 | 235 / 327 |
+
+Con un fundador solo a tiempo parcial y compra al 16 %, el nicho solo cabe en unas 800 h con combinaciones como **P ≥ 40 € y s ≥ 0,6 (≈ 660 h)** o **P ≥ 80 € y s ≥ 0,4 (≈ 520 h)**. Si la compra sale al 30 %, el umbral sube mucho. Son cifras brutas, antes del REBU y de la cuota de autónomos.
+
+Lo que decide es cuántos compradores hay en lista de espera por referencia (que determina s) y a qué precio se compra (k). **Ninguna de las dos variables está medida.** No se encontró un equivalente español de Replacements [D, ausencia en la búsqueda, F3c]. Si las piezas son antigüedades, entra el riesgo de prevención del blanqueo (§2).
 
 **(b) Agrupar demanda nostálgica para reediciones con licencia.**
 - Para el peluche concreto es un proyecto puntual: hay que localizar al titular de los derechos y fabricar un mínimo de unas 200–300 unidades [V-ext, F3d].
@@ -187,7 +197,7 @@ Si falta alguna de las dos primeras, es un flujo con LLM. Si no hace falta lengu
 |---|---|---|
 | Aclarar la petición | Flujo con LLM y confirmación del cliente | Variabilidad moderada; el error es barato si el cliente confirma |
 | Identificar el objeto exacto | **Agente, solo lectura** | Número de búsquedas impredecible. No hay benchmark para objetos descatalogados. En productos corrientes, en otro dominio, la identificación supera el 95 % con foto limpia y baja al 69–75 % con fotos defectuosas [V-ext, A5] |
-| Buscar en la cola larga de webs | **Agente, solo lectura** | Tarea abierta. En búsqueda difícil (BrowseComp) los agentes rondan el 85–93 %. En benchmarks de compra (ShoppingComp) dan el 11–18 %, y en compras sencillas reales (estudio de Visa) el 57 % de media [V-ext, A5]. Son tareas distintas |
+| Buscar en la cola larga de webs | **Agente, solo lectura** | Tarea abierta. En búsqueda difícil (BrowseComp) los agentes rondan el 85–93 %, según cifras casi todas autodeclaradas y recogidas en tablas de terceros que no coinciden entre sí. En benchmarks de compra (ShoppingComp) dan el 11–18 %, y en compras sencillas reales (estudio de Visa) el 57 % de media [V-ext, A5]. Son tareas distintas |
 | Vigilancia continua | **Software determinista**: alertas nativas revisadas por una persona, o una API oficial donde la haya, más un clasificador barato | Un agente diario costaría unos 30 € al mes por petición, frente a céntimos [D, A4 §4.6]. Las condiciones de uso prohíben la extracción no autorizada [A6] |
 | Deduplicar y emparejar anuncios | Flujo con LLM y reglas | F1 ≈ 87 en un benchmark de productos (2024) [V-ext, A5] |
 | Evaluar candidatos | LLM propone, **una persona decide** | Coste alto del error; sin autenticación con IA de fiabilidad independiente [A5, A7] |
@@ -197,7 +207,7 @@ Si falta alguna de las dos primeras, es un flujo con LLM. Si no hace falta lengu
 | Cobro, pago y custodia | **Software determinista sobre una pasarela autorizada**; la empresa nunca tiene el dinero de terceros | PSD2 y RDL 19/2018 [V-ext, A6 §2.5] |
 | Incidencias | **Persona** | Responsabilidad y reputación |
 
-**Regla de diseño** [D, A4; «trifecta letal» de Willison]: lo que lee anuncios de terceros no envía mensajes ni mueve dinero, y toda acción hacia fuera pasa por un punto de control humano. Aunque la inyección haya bajado al 1–1,4 %, sigue siendo un riesgo real con dinero de por medio.
+**Regla de diseño** [D, A4; «trifecta letal» de Willison]: lo que lee anuncios de terceros no envía mensajes ni mueve dinero, y toda acción hacia fuera pasa por un punto de control humano. Aunque la cifra más reciente registrada sea del 1,4 % (nov. 2025, O-04), sigue sin ser cero, y aquí hay dinero de por medio.
 
 ---
 
@@ -206,7 +216,7 @@ Si falta alguna de las dos primeras, es un flujo con LLM. Si no hace falta lengu
 | Disciplina | Práctica | Fuente | Por qué aplica | Qué la contradice |
 |---|---|---|---|---|
 | Ingeniería de agentes | Workflow antes que agente; empezar por lo simple | Anthropic 2024 [V] | La mayoría de pasos son repetibles (§3) | Los agentes rinden más en tareas abiertas: se usan solo en los dos pasos de lectura |
-| Seguridad | Separar la lectura de contenido no confiable de la acción; punto de control humano antes de lo irreversible | Willison [V-ext]; guía de OpenAI 2025 [V-ext]; Anthropic 2025 [V-ext] | Los anuncios son un vector de inyección | La tasa de inyección baja con cada modelo, pero no a cero |
+| Seguridad | Separar la lectura de contenido no confiable de la acción; punto de control humano antes de lo irreversible | Willison [V-ext]; guía de OpenAI 2025 [V-ext]; Anthropic 2025 [V-ext] | Los anuncios son un vector de inyección | Las cifras publicadas son bajas, pero no comparables entre sí y no nulas |
 | Evaluación | Medir la fiabilidad repetida sobre casos propios antes de automatizar | tau-bench 2024 [V-ext] | El éxito de un intento se desploma al repetir | No hay cifras recientes de fiabilidad repetida [A4] |
 | Validación | Hipótesis explícitas con **criterios de abandono fijados antes** | Camuffo et al. 2020 y réplica SMJ 2024 [V-ext] | El efecto probado es abandonar a tiempo | Felin et al.; Boddington y Kavadias [V-ext] |
 | Producto | Prueba manual **anotando horas por caso** | Savoia; casos concierge [V-ext, A8] | Sin horas medidas, la prueba engaña | Sin costes de concierge documentados [A8] |
@@ -255,10 +265,11 @@ Si falta alguna de las dos primeras, es un flujo con LLM. Si no hace falta lengu
   - consulta legal: 200–500 €;
   - cuota de autónomos: unos 89 €/mes con tarifa plana [V-ext, O-07];
   - pasarela: un porcentaje por cobro;
-  - total del orden de 1.000–1.500 € para 2–3 meses.
+  - total del orden de 600–1.300 € más la pasarela, para 2–3 meses.
 
 **Riesgo legal de la prueba: acotado, no nulo, pendiente de consulta** [D, A6]:
 - En el brazo B, quien compra en nombre propio y revende es un **vendedor profesional**. Exige darse de alta como autónomo antes de empezar y responder ante los consumidores por la garantía. Además se aplican el REBU y, si hay antigüedades, posiblemente la prevención del blanqueo [sin verificar, A6 §7–9].
+- La lista de espera del brazo B trata datos de los compradores. Se aplica el RGPD: base jurídica (consentimiento o contrato), información del art. 13 y conservación mínima. Conviene incluirlo en la consulta legal.
 - En el brazo A, si quien escribe promociona un servicio propio, se aplica el art. 21 de la LSSI.
 - Nunca se escribe haciéndose pasar por otro.
 

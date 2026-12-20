@@ -1,6 +1,6 @@
 # Plan de investigación — Objetos singulares (v1, 2026-12-20)
 
-Estado: **APROBADO 2026-12-20** (con supuestos por defecto §0). Fase 1 en curso.
+Estado: **COMPLETADO 2026-12-20**. Informe en informe/INFORME-FINAL.md. Plan v2 (fase 3 reorientada) en registro/fase2-reevaluacion.md.
 
 ## 0. Supuestos de partida (preguntas sin respuesta del promotor)
 

@@ -39,3 +39,14 @@ capital_rotacion = piezas*C*rotacion_meses/12
 stock_muerto_anual = piezas*(1-s)*C
 print(f"\nP=25, s=0,6, compra 16 %: piezas compradas/año {piezas:.0f}, ventas {ventas:.0f}, horas {horas:.0f}")
 print(f"  flujo de compras/año {piezas*C:.0f} €; capital en rotación (~{rotacion_meses} meses) {capital_rotacion:.0f} €; stock no vendido acumulado/año {stock_muerto_anual:.0f} € de coste")
+
+# Horas al año necesarias para 20.000 € brutos (compra al k %), frente a ~800 h a tiempo parcial
+def horas_para(objetivo, P, s, k=0.16, f=0.10, E=3, r=0.05, ha=0.25, hs=0.3):
+    b = s*(P*(1-f)-E) - k*P*(1+r)
+    if b <= 0: return float('inf')
+    piezas = objetivo/b
+    return piezas*ha + piezas*s*hs
+for k in (0.16, 0.30):
+    print(f"\nHoras/año para 20.000 € brutos, compra al {int(k*100)} %   s=0,4 / 0,6 / 0,8")
+    for P in (25, 40, 80):
+        print(f"  P={P:>3} €:", [(lambda h: "no rentable" if h==float("inf") else round(h))(horas_para(20000, P, s, k=k)) for s in (0.4, 0.6, 0.8)])

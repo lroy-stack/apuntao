@@ -7,6 +7,6 @@ Cómo retomarlo sin la conversación original:
 2. `registro/decisiones.md`: qué ha cambiado y por qué, en orden.
 3. `registro/hallazgos.md`, `registro/supuestos.md` y `registro/preguntas-abiertas.md`: estado del conocimiento.
 4. `agentes/`: informes de los subagentes (material de trabajo, sin sintetizar).
-5. `informe/`: síntesis y conclusiones.
+5. `informe/INFORME-FINAL.md`: conclusiones (los borradores y las revisiones adversariales están en `informe/`).
 
 Marcas: [V] verificado (fuente y fecha), [D] deducido (con razonamiento), [S] supuesto.
