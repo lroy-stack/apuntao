@@ -7,3 +7,4 @@
 - 2026-12-20 · A1 terminado. Limitación: WebFetch bloqueado en varias webs (Reddit, Art Basel, Wikipedia); muchas [V] proceden de extractos del buscador. Acción: en fase 3 reverificar en origen las cifras decisivas y degradar a [V-extracto] las que no se puedan abrir.
 - 2026-12-20 · Fase 1 completa (8/8). Intento de crear entorno con dominios de fuentes primarias: rechazado por el servicio. Plan v2: fase 3 reorientada (F3-a…e), ver registro/fase2-reevaluacion.md.
 - 2026-12-20 · F3-d terminado: 'se busca' del comprador es legal [D] pero Wallapop/eBay/FB lo prohíben en sus reglas [V-extracto]; canales físicos de Mallorca sin servicio de encargo documentado; reedición con licencia viable solo con titular localizado y mínimos ~200-300 uds. Ninguna fuente abierta en origen.
+- 2026-12-20 · Revisión adversarial v1: 30 hallazgos (5 altos). Informe v2 con correcciones (informe/correcciones-v1-v2.md). Se lanza la segunda revisión.
