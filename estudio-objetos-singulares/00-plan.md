@@ -1,6 +1,6 @@
 # Plan de investigación — Objetos singulares (v1, 2026-12-20)
 
-Estado: **PENDIENTE DE APROBACIÓN**. No se ha investigado nada aún, salvo una prueba de herramientas.
+Estado: **APROBADO 2026-12-20** (con supuestos por defecto §0). Fase 1 en curso.
 
 ## 0. Supuestos de partida (preguntas sin respuesta del promotor)
 
