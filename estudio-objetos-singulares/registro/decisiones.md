@@ -4,3 +4,5 @@
 - 2026-12-20 · Preguntas P1–P5 sin respuesta; se adoptan supuestos por defecto (00-plan.md §0).
 - 2026-12-20 · Replanteamiento: segmentar por tramos de valor; añadir líneas de oferta (L2), precedentes (L3) e impacto (L10). Motivo en 00-plan.md §1.
 - 2026-12-20 · Plan aprobado por el promotor («Adelante») con supuestos por defecto. Se lanza fase 1 con 8 subagentes.
+- 2026-12-20 · A1 terminado. Limitación: WebFetch bloqueado en varias webs (Reddit, Art Basel, Wikipedia); muchas [V] proceden de extractos del buscador. Acción: en fase 3 reverificar en origen las cifras decisivas y degradar a [V-extracto] las que no se puedan abrir.
+- 2026-12-20 · Fase 1 completa (8/8). Intento de crear entorno con dominios de fuentes primarias: rechazado por el servicio. Plan v2: fase 3 reorientada (F3-a…e), ver registro/fase2-reevaluacion.md.
