@@ -9,3 +9,5 @@
 - 2026-12-22 · Modelo propio del coordinador, independiente del de H04.
 - 2026-12-22 · Zona piloto: **Alicante ciudad, VPP sobre suelo público**. Alternativa: València.
 - 2026-12-22 · Veredicto: no a la promesa general del −20/−30 %; sí condicionado a un piloto de viabilidad de VPP.
+- 2026-12-22 · Revisión adversarial independiente: 18 hallazgos (5 graves). Todos aceptados y corregidos, ver `informe/revision-adversarial.md`.
+- 2026-12-22 · Zona piloto Alicante pasa a **provisional** hasta reunir diez expedientes.

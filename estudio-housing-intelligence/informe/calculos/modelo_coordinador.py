@@ -136,3 +136,33 @@ if __name__ == "__main__":
         fl=flujo(e,re,x); ac=0; mn=0
         for f in fl: ac+=f; mn=min(mn,ac)
         print(f"| {nom} | {n(sum(fl))} | {pc(tir(fl))} | {n(van(.10,fl))} | {n(-mn)} |")
+
+    print("\n## 11. Vivienda libre con precios de suelo observados (H04, V-ext, un solo dato por ciudad). Mismos supuestos que la sección 6")
+    print("| Ciudad | Suelo observado EUR/m2 techo | Suelo residual del modelo | Rebaja posible con 18 % de beneficio | Beneficio con −20 % | con −25 % |\n|"+"---|"*6)
+    for c,p,s in (("València",4575,834),("Benidorm",5075,583),("Alicante (precio alto)",3806,1200),("Alicante (precio bajo)",2763,1200)):
+        k=(1451*(1.15 if c=="Benidorm" else 1)*80+36*700)*1.1966*1.048; I=p*80+20000; L=s*80*1.248
+        b=lambda d:(I*(1-d)*.96-k-L)/(I*(1-d))
+        print(f"| {c} | {s} | {n((I*.78-k)/1.248/80)} | {pc(1-(k+L)/.78/I)} | {pc(b(.2))} | {pc(b(.25))} |")
+
+    print("\n## 12. Precio mínimo con ayuda plena (600, art. 55) según el suelo privado, vivienda de 75 m2")
+    print("   Tope legal: 36.517 con anejos al 60 %; 44.779 si los anejos se valoran a 1,25 veces el precio máximo (lectura del art. 38.7)")
+    print("| Suelo por vivienda | favorable | central | adverso |\n|---|---|---|---|")
+    for s in (20000,36517,44779):
+        print(f"| {n(s)} | "+" | ".join(pc((coste_viv(e)+s*1.03-600*u)/(1-.15-COMERCIAL[e])/eq/MODULO-1) for e in PEC)+" |")
+
+    print("\n## 13. Caso Ceuta con ayuda de suelo público (V: RD 326/2026, art. 38.4: hasta 500 EUR/m2 útil en las viviendas de venta). Encaje de la permuta sin confirmar")
+    for e in PEC:
+        r=promocion(venta,pub,26,26,0,e); print(f"  {e}: margen {pc(r['margen'])} -> {pc((r['beneficio']+500*venta)/r['ingresos'])} (ayuda {n(500*venta)})")
+
+    print("\n## 14. Sensibilidad del caso Ceuta al sótano (resto central)")
+    for so in (550,700,850,1000):
+        PEC["_"]=PEC["central"]; PEC_SOTANO["_"]=so
+        for d in (INDIRECTOS,COMERCIAL,FINANC): d["_"]=d["central"]
+        m0=promocion(venta,pub,26,26,0,"_")["margen"]; lo,hi=800,2500
+        for _ in range(50):
+            PEC["_"]=(lo+hi)/2
+            if promocion(venta,pub,26,26,0,"_")["margen"]>.15: lo=PEC["_"]
+            else: hi=PEC["_"]
+        ob=promocion(venta,pub,26,26,0,"_")["obra"]
+        print(f"  sótano {so}: margen {pc(m0)}; umbral de obra sobre rasante para 15 %: {n(lo)}; contrata total {n(ob)} = {n(ob/32)} por vivienda")
+        for d in (PEC,PEC_SOTANO,INDIRECTOS,COMERCIAL,FINANC): d.pop("_")

@@ -73,3 +73,30 @@
 | base | 990.964 | 20,4 % | 386.879 | 3.724.993 |
 | pesimista | 86.185 | 1,5 % | -372.844 | 4.581.403 |
 | base, obra +15 % y 12 meses de retraso | 353.616 | 4,5 % | -316.156 | 4.362.341 |
+
+## 11. Vivienda libre con precios de suelo observados (H04, V-ext, un solo dato por ciudad). Mismos supuestos que la sección 6
+| Ciudad | Suelo observado EUR/m2 techo | Suelo residual del modelo | Rebaja posible con 18 % de beneficio | Beneficio con −20 % | con −25 % |
+|---|---|---|---|---|---|
+| València | 834 | 1.241 | 13,5 % | 11,7 % | 6,0 % |
+| Benidorm | 583 | 1.335 | 22,6 % | 20,5 % | 15,5 % |
+| Alicante (precio alto) | 1200 | 760 | -17,3 % | -18,4 % | -26,0 % |
+| Alicante (precio bajo) | 1200 | 109 | -58,0 % | -58,0 % | -68,3 % |
+
+## 12. Precio mínimo con ayuda plena (600, art. 55) según el suelo privado, vivienda de 75 m2
+   Tope legal: 36.517 con anejos al 60 %; 44.779 si los anejos se valoran a 1,25 veces el precio máximo (lectura del art. 38.7)
+| Suelo por vivienda | favorable | central | adverso |
+|---|---|---|---|
+| 20.000 | -36,6 % | -22,3 % | -1,1 % |
+| 36.517 | -28,2 % | -13,8 % | 7,5 % |
+| 44.779 | -24,0 % | -9,6 % | 11,8 % |
+
+## 13. Caso Ceuta con ayuda de suelo público (V: RD 326/2026, art. 38.4: hasta 500 EUR/m2 útil en las viviendas de venta). Encaje de la permuta sin confirmar
+  favorable: margen 28,8 % -> 43,4 % (ayuda 789.000)
+  central: margen 15,3 % -> 30,0 % (ayuda 789.000)
+  adverso: margen -4,1 % -> 10,6 % (ayuda 789.000)
+
+## 14. Sensibilidad del caso Ceuta al sótano (resto central)
+  sótano 550: margen 18,5 %; umbral de obra sobre rasante para 15 %: 1.315; contrata total 3.612.945 = 112.905 por vivienda
+  sótano 700: margen 15,3 %; umbral de obra sobre rasante para 15 %: 1.255; contrata total 3.612.945 = 112.905 por vivienda
+  sótano 850: margen 12,1 %; umbral de obra sobre rasante para 15 %: 1.196; contrata total 3.612.945 = 112.905 por vivienda
+  sótano 1000: margen 8,9 %; umbral de obra sobre rasante para 15 %: 1.136; contrata total 3.612.945 = 112.905 por vivienda

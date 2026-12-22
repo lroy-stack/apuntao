@@ -8,20 +8,20 @@
 
 ## 1. Resumen ejecutivo
 
-**La hipótesis general no se sostiene.** Comprar suelo a precio de mercado, construir vivienda libre y venderla un 20–30 % más barata no deja beneficio en ninguna de las cuatro ciudades. Con un 25 % de rebaja, el modelo da pérdidas del 8 % de las ventas. Para cuadrar, el suelo tendría que costar entre un 47 % y un 83 % menos, según ciudad y rebaja, y en Alicante a veces no basta ni con suelo gratis.
+**La hipótesis general no está demostrada.** Si el suelo ya se paga al máximo que permite el precio de mercado, rebajar la vivienda un 25 % deja pérdidas. Solo cuadra comprando el suelo muy por debajo de ese máximo: entre un 47 % y un 83 % menos para rebajar un 20–25 %. En Alicante, con la referencia de precio más baja, no basta ni con suelo gratis. Hay dos referencias aisladas de suelo barato en València y Benidorm que acercarían la rebaja al 13–23 %, pero son una tasación y un anuncio, no operaciones repetibles.
 
-**El software no produce la rebaja.** Optimizar diseño y análisis aporta unos 3 puntos de precio [D/S]. La rebaja sale de cuatro sitios: suelo barato, menos margen, ayudas públicas o un precio máximo legal.
+**El software no produce la rebaja.** Si ahorrase un 3 % de obra y un punto de comercialización, aportaría unos 3 puntos de precio. Es un supuesto sin medir. La rebaja sale sobre todo de suelo barato, menos margen, ayudas públicas o un precio máximo legal.
 
-**Hay una versión que puede funcionar: vivienda protegida (VPP) sobre suelo público, con ayuda ya concedida.**
-- En una promoción como la de la calle Ceuta de Alicante, el margen central es del 15 % de las ventas. Es frágil: baja al 3 % si la obra sube un 15 % y a −4 % en el escenario adverso.
-- El Plan Estatal de Vivienda permite hasta 600 €/m² útil para VPP permanente en venta sobre suelo privado [V]. Con la ayuda completa, el precio mínimo viable baja a unos 2.000 €/m² útil, un 22 % menos que el precio máximo legal de 2.568 €. No se ha encontrado la convocatoria valenciana, así que hoy es una posibilidad, no un ingreso.
+**La vía más defendible es la vivienda protegida (VPP) sobre suelo público, con ayuda ya concedida.**
+- **Sin ayuda es frágil.** En una promoción como la de la calle Ceuta de Alicante, el margen va del −4 % al 29 % según el coste de obra, con un 15 % en el caso intermedio. La UPV, con el precio máximo anterior de 2.400 €, considera la VPP «totalmente inviable» [V]. El máximo subió después un 7 %, frente a un 17,1 % de alza de costes desde 2023.
+- **Con ayuda cambia.** El Plan Estatal prevé hasta 500 €/m² útil para viviendas protegidas permanentes en venta cuando se promueven sobre suelo público en colaboración público-privada [V]. Aplicada entera, llevaría el margen a entre el 11 % y el 43 %. Falta confirmar que cubra una permuta como la de Ceuta y no se ha encontrado la convocatoria valenciana.
 
 **Decisiones propuestas**
 
 | Decisión | Propuesta |
 |---|---|
 | Promesa «20–30 % bajo mercado» | **No.** No publicarla ni construir el producto sobre ella |
-| Zona piloto | **Alicante ciudad**, VPP sobre suelo público |
+| Zona piloto | **Alicante ciudad**, VPP sobre suelo público. Provisional hasta reunir diez expedientes |
 | Cliente | Promotores pequeños y medianos y cooperativas que preparan ofertas a concursos de VPP |
 | Primer producto | Informe de viabilidad de pago, revisado por un arquitecto. No una plataforma |
 | Siguiente paso | Contrastar el motor con concursos ya resueltos y cobrar tres informes antes de programar |
@@ -43,7 +43,8 @@
 - **Calpe** depende del comprador extranjero: 78 % de las compras en 2024 [V-ext]. **Benidorm** es mixto. En ambos, una rebaja sin requisitos de residencia y reventa puede acabar en segunda residencia [D].
 - **València** tiene el precio de obra nueva mejor medido, con solo 189 pisos nuevos en oferta [V-ext].
 - **Alicante** tiene un problema de medición. Sus fuentes de obra nueva difieren hasta el doble porque unas miden oferta, otras tasación y otras escrituras.
-- **Demanda de VPP en Alicante:** el censo municipal tenía 870 inscritos en febrero de 2026 [V-ext].
+- **Demanda de VPP en Alicante: por contrastar.** El censo municipal tenía 870 inscritos en febrero de 2026 [V-ext]. Enfrente hay oferta en camino: más de 220 viviendas del Plan Vive en solares cedidos por el Ayuntamiento [V] y 407 VPP en Lomas de Garbinet [V-ext].
+- **Esfuerzo:** una vivienda de 60 m² con garaje y trastero, a precio máximo, pide una entrada de unos 41.000 € y una cuota de 736 € al mes al 3,5 % y 30 años [D/S]. La renta media de un hogar alicantino alcanza para la cuota; el obstáculo es la entrada. También hay límites de ingresos y reservas para jóvenes.
 
 ### Qué significa «por debajo de mercado»
 
@@ -72,7 +73,7 @@ No se encontraron sus precios ni pruebas independientes de precisión. **La viab
 
 ### Vivienda libre: cálculo hacia atrás
 
-Supuestos: obra sobre rasante de 1.451 €/m² [V-ext] (Benidorm, 15 % más [S]), sótano aparte a 700 €/m² [S], beneficio del 18 % y comercialización del 4 %.
+Supuestos: obra sobre rasante de 1.451 €/m² [V-ext] (Benidorm, 15 % más [S]), sótano aparte a 700 €/m² [S], garaje y trastero vendidos en 20.000 € [S], beneficio del 18 % y comercialización del 4 %.
 
 | Ciudad | Precio, €/m² | Suelo máximo a precio de mercado, €/m² | Recorte de suelo para −20 / −25 / −30 % |
 |---|---|---|---|
@@ -82,15 +83,25 @@ Supuestos: obra sobre rasante de 1.451 €/m² [V-ext] (Benidorm, 15 % más [S])
 | Benidorm (precio estimado) | 5.075 | 1.335 | 50 / 62 / 75 % |
 | Calpe (precio estimado) | 4.670 | 1.300 | 47 / 59 / 71 % |
 
-El suelo es el máximo que el proyecto puede pagar, no un precio observado. El modelo de H04, con el garaje incluido en la obra, daba recortes algo menores (40–78 %). La conclusión no cambia.
+El suelo de esta tabla es el máximo que el proyecto puede pagar, **no un precio observado**. Pagándolo, una rebaja del 25 % deja −8 % de margen en cualquier ciudad: es una consecuencia aritmética, no cuatro pruebas independientes. Los recortes bajan unos 5–14 puntos si el garaje se vende al precio de VPP, o si la obra de 1.451 € ya incluye el sótano, algo que la fuente no aclara.
+
+**Contraste con suelo observado.** Hay muy pocos datos y son débiles [V-ext]:
+
+| Ciudad | Suelo observado, €/m² | Rebaja posible con 18 % de beneficio | Beneficio con −20 % | Con −25 % |
+|---|---|---|---|---|
+| València (tasación municipal de 2025) | 834 | 13,5 % | 11,7 % | 6,0 % |
+| Benidorm (un anuncio; precio de venta estimado) | 583 | 22,6 % | 20,5 % | 15,5 % |
+| Alicante, precio alto (un promotor en prensa) | 1.200 | Ninguna | −18,4 % | −26,0 % |
+
+La hipótesis puede cumplirse en una parcela concreta comprada muy barata. No hay prueba de que se pueda repetir ni de que esos suelos se vendan hoy a ese precio.
 
 ### De dónde puede salir la rebaja
 
-Puntos sobre el precio en València, según H04 [D/S]:
+Puntos sobre el precio, según H04 [D/S]. Los rangos recogen las cuatro ciudades y no se suman sin más:
 
 | Palanca | Puntos | ¿Depende del software? |
 |---|---|---|
-| Optimización de diseño y análisis | ~3 | Sí |
+| Optimización de diseño y análisis (supuesta, sin medir) | ~3 | Sí |
 | Comercialización del 4 % al 1 % | 3,7 | En parte |
 | Obra un 10 % más barata | 5–6 | No |
 | Beneficio del 18 % al 10 % | 9,3 | No |
@@ -104,32 +115,44 @@ Una cooperativa con obra un 5 % más barata y comercialización mínima llega a 
 
 Caso inspirado en la calle Ceuta: 32 viviendas, de las que seis se entregan como pago del suelo. Las superficies en venta son supuestas.
 
-| Escenario | Margen | Con obra +15 % | Beneficio antes de financiación | TIR del proyecto |
-|---|---|---|---|---|
-| Favorable (obra 1.131 €/m²) | 28,8 % | 18,3 % | 1,64 M€ | 38,5 % |
-| Central (1.250 €/m²) | 15,3 % | 2,9 % | 0,99 M€ | 20,4 % |
-| Adverso (1.451 €/m²) | −4,1 % | −19,2 % | 0,09 M€ | 1,5 % |
+| Escenario (obra sobre rasante) | Margen | Con obra +15 % | Beneficio tras financiación | TIR del proyecto, sin deuda | Margen con ayuda de 500 €/m² |
+|---|---|---|---|---|---|
+| Favorable: 1.131 €/m² [V] | 28,8 % | 18,3 % | 1,55 M€ | 38,5 % | 43,4 % |
+| Intermedio: 1.250 €/m² [S] | 15,3 % | 2,9 % | 0,82 M€ | 20,4 % | 30,0 % |
+| Adverso: 1.451 €/m² [V-ext] | −4,1 % | −19,2 % | −0,22 M€ | 1,5 % | 10,6 % |
 
-- La obra central no puede pasar de **1.255 €/m²** para conservar un 15 % de margen, y a 1.534 €/m² el beneficio es cero.
-- El garaje decide: si las plazas y trasteros no se venden, el margen central pasa a −11,5 %.
-- Con el módulo anterior (2.400 €), el margen central era del 9,5 %. Eso es compatible con que la calle Ceuta tuviera un solo licitador, pero no lo explica: Hermanos Machado reunió siete en julio de 2026 con el mismo módulo [V-ext].
+- **El caso intermedio está al límite.** Para conservar un 15 % de margen, el contrato de obra completo, con sótano, no puede pasar de unos **3,6 M€, 113.000 € por vivienda**. El sótano es un supuesto: entre 550 y 1.000 €/m², el margen se mueve del 18,5 % al 8,9 %.
+- **La columna con ayuda es condicional.** Supone el importe máximo y que la permuta sea un «negocio jurídico análogo» a los que cita el plan.
+- El garaje decide: si las plazas y trasteros no se venden, el margen intermedio pasa a −11,5 %.
+- Con el módulo anterior (2.400 €), el margen intermedio era del 9,5 %. Eso es compatible con que la calle Ceuta tuviera un solo licitador, pero no lo explica: Hermanos Machado reunió siete en julio de 2026 con el mismo módulo [V-ext].
 
 ### Efecto de la ayuda estatal
 
-Vivienda de 75 m² útiles con garaje y trastero, margen del 15 % y suelo a 20.000 € por vivienda [D/S]:
+El RD 326/2026 tiene dos líneas útiles para venta [V]:
 
-| Escenario | Precio mínimo sin ayuda | Con 300 €/m² | Con 600 €/m² |
+| Línea | Importe máximo | Condición principal |
+|---|---|---|
+| Suelo público, colaboración público-privada (arts. 33–38) | 500 €/m² útil en las viviendas de venta con las que se paga al adjudicatario | Protección permanente; derecho de superficie, concesión «o negocio jurídico análogo» |
+| Suelo privado (arts. 50–58) | 600 €/m² útil y 55 % de la inversión | Protección permanente |
+
+**¿Bajaría el precio en suelo privado?** Precio mínimo frente al máximo legal de 2.568 €, con ayuda completa y margen del 15 % [D/S]:
+
+| Suelo por vivienda de 75 m² | Favorable | Intermedio | Adverso |
 |---|---|---|---|
-| Favorable | 2.197 | 1.913 | 1.629 |
-| Central | 2.571 | 2.283 | 1.996 |
-| Adverso | 3.123 | 2.832 | 2.541 |
+| 20.000 €, nivel de concurso público | −37 % | −22 % | −1 % |
+| 36.517 €, tope legal en lectura estricta | −28 % | −14 % | +8 % |
+| 44.779 €, tope legal en lectura amplia | −24 % | −10 % | +12 % |
 
-Precio máximo legal: 2.568 €/m² útil. Tres reservas:
+En el caso intermedio la rebaja sería del 10–22 % y en el adverso, casi nula. No hay datos de precio de suelo privado para VPP.
+
+**Reservas**
 1. No se encontró la convocatoria valenciana; sí un convenio de 798 M€ [V-ext].
-2. La ayuda se refiere a **suelo privado** y protección permanente [V]. No está claro si cubre suelo público adquirido por permuta, y el decreto valenciano limita la protección a 30 años.
-3. Sin un precio de venta fijado en las bases, la ayuda puede acabar en el valor del suelo o en el margen, no en el comprador [D].
+2. Los importes son máximos y la concesión no es automática.
+3. El decreto valenciano limita la protección a 30 años, pero remite al plan estatal cuando la promoción se acoge a él (art. 7.4) [V].
+4. El último 20 % se cobra con la obra terminada y parte de las viviendas vendidas. En la línea de suelo privado consta así [V]; ese tramo hay que financiarlo.
+5. Sin un precio de venta fijado en las bases, la ayuda puede acabar en el suelo o en el margen, no en el comprador [D].
 
-La protección permanente da además un IVA del 4 % en vez del 10 %: el comprador paga un 5,5 % menos [V].
+Si la calificación es permanente, el IVA es del 4 % en vez del 10 % y el comprador paga un 5,5 % menos [V]. No se aplica por defecto a la VPP con plazo.
 
 ---
 
@@ -235,7 +258,7 @@ En VPP se añade el límite legal: el suelo no puede superar el 15 % de los prec
 
 ### Valoración vivienda a vivienda
 
-- **VPP:** precio máximo × superficie útil, más garaje (hasta 25 m²) y trastero (hasta 8 m²) al 60 % del precio por metro. Una vivienda de 60 m² con ambos sale por 204.926 € como máximo.
+- **VPP:** precio máximo × superficie útil, más garaje (hasta 25 m²) y trastero (hasta 8 m²) al 60 % del precio por metro. Una vivienda de 60 m² con ambos sale por 204.926 € como máximo, más IVA.
 - **Vivienda libre:** precio de referencia ajustado por superficie, planta, vistas, terraza, orientación, estado y barrio. Después se reescala para que la suma coincida con el ingreso previsto. No hay coeficientes locales fiables: hasta tener testigos de cierre, el ajuste por orientación debe ser cero y el resto llevar intervalo.
 
 ---
@@ -313,12 +336,14 @@ Las fases avanzan por resultado, no por calendario.
 | Fase | Trabajo | Condición para seguir | Si falla |
 |---|---|---|---|
 | 0. Problema | 10 entrevistas a promotores y cooperativas; ofrecer 3 informes de pago | 3 informes cobrados | Parar o cambiar de cliente |
-| 1. Contraste | Aplicar el modelo a 10 concursos resueltos, sin mirar antes el resultado | Separa los desiertos o de un solo licitador de los muy disputados mejor que el azar | El motor no aporta señal; replantear |
+| 1. Contraste | Reunir 10 expedientes resueltos de la Comunitat y ordenarlos por margen calculado sin mirar el resultado | En al menos el 80 % de las parejas posibles, el concurso con más margen tuvo más licitadores [S] | El motor no aporta señal; replantear |
 | 2. Extracción | 40 parcelas de Alicante, 8 parámetros, resueltas por un arquitecto | ≥ 95 % de acierto en lo aceptado y ningún error de edificabilidad sin avisar [S] | Vender asistencia a arquitectos, no cálculo automático |
 | 3. Informe asistido | Producir informes con código propio y revisión humana | Clientes que repiten y coste menor que el precio | Mantenerlo como consultoría |
 | 4. MVP web | Autoservicio para concursos de VPP | Uso recurrente | No ampliar |
 
 El umbral de la fase 2 se propuso para 40 parcelas en cuatro ciudades; aquí se concentra en Alicante. Diez concursos son pocos para una conclusión estadística: la fase 1 descarta un motor inútil, no certifica uno bueno.
+
+**Presupuesto: sin cerrar.** No hay base para dar un coste total. Las fases 0 y 1 no necesitan programar una plataforma ni comprar datos. La fase 2 exige el presupuesto de un arquitecto para 40 parcelas: conviene pedirlo antes de empezar y fijar entonces un tope de gasto. En la fase 0, probar varios precios de informe con clientes distintos y anotar horas reales por informe; sin esas dos cifras no se puede saber si el negocio gana dinero.
 
 ---
 
@@ -331,10 +356,11 @@ El umbral de la fase 2 se propuso para 40 parcelas en cuatro ciudades; aquí se 
 | Concursos con precio de suelo publicado | **Varios** | Algunos, con permuta discutida | No localizados | No localizados |
 | Plan consultable | Mapa con capa del plan | **Datos abiertos** | PDF | Geoportal |
 | Precio de vivienda libre fiable | No | **Sí** | No | No |
-| Demanda residencial local | Alta | **Alta** | Mixta | Baja |
-| Fuentes accesibles desde este entorno | **Sí** | No | Sin comprobar | Sin comprobar |
+| Demanda residencial local | Por contrastar | Por contrastar | Mixta | Baja |
 
-El punto débil de Alicante, su precio libre, importa menos en VPP porque el precio es legal. **Para vivienda libre, la elección sería València.**
+El punto débil de Alicante, su precio libre, importa menos en VPP porque el precio es legal. **Para vivienda libre, la elección sería València**, como proponía el informe de mercado H04.
+
+**La elección es provisional.** Solo se ha leído un expediente resuelto en la ciudad, Ceuta. Antes de confirmarla hay que comprobar que se pueden reunir diez en Alicante, su provincia y el resto de la Comunitat.
 
 ### Operaciones públicas para contrastar
 
@@ -384,8 +410,8 @@ Probabilidad e impacto son juicios razonados, no frecuencias.
 
 | Riesgo | Prob. | Impacto | Mitigación |
 |---|---|---|---|
-| Sobrecoste de obra: +15 % deja el margen en 3 % | Alta | Muy alto | Precio cerrado y dos ofertas antes de licitar |
-| Ayuda no convocada, tardía o no aplicable a suelo público | Alta | Muy alto | No contarla hasta que esté concedida |
+| Sobrecoste de obra: +15 % deja el margen intermedio en 3 % | Alta | Muy alto | Precio cerrado y dos ofertas antes de licitar |
+| Ayuda no convocada, tardía o no aplicable a la permuta | Alta | Muy alto | No contarla hasta que esté concedida |
 | Garajes sin vender | Media | Muy alto | Estudiar demanda de plazas; pedir reducción |
 | Constructora ausente o insolvente | Media-alta | Muy alto | Constructora desde el diseño; aval y sustitución |
 | Retraso de licencia | Alta | Alto | Holgura de 12 meses; no fiarse del plazo legal |
@@ -400,7 +426,7 @@ Probabilidad e impacto son juicios razonados, no frecuencias.
 
 ### Cuándo está «completamente financiada» una promoción
 
-> Capital desembolsado + préstamo firmado + ayudas concedidas + anticipos garantizados ≥ suelo + obra + indirectos + impuestos + intereses + contingencia
+> Capital desembolsado + préstamo firmado + ayudas concedidas y cobrables a tiempo + anticipos garantizados ≥ suelo + obra + indirectos + impuestos + intereses + contingencia
 
 Además debe superar la prueba conjunta. Ocho puertas, en orden:
 1. Suelo bajo control, con condición de licencia y financiación.
@@ -412,7 +438,13 @@ Además debe superar la prueba conjunta. Ocho puertas, en orden:
 7. Contrato de obra a precio cerrado, con aval.
 8. Firma simultánea de suelo, capital, préstamo y obra.
 
-En el caso central, el préstamo rondaría 2,96 M€ con financiación del 65 % del coste [S]. Vender siete u ocho de las 26 viviendas cubriría la referencia bancaria del 50 % del préstamo con depósito del 10 %. El capital propio rondaría 1,59 M€, algo más del 25 % del valor terminado, que es la otra referencia [V/D]. El banco puede exigir más. Con la prueba conjunta el margen queda en 1–3 %, así que **este caso no pasaría el filtro sin una obra más barata, más capital o una ayuda concedida.**
+En el caso intermedio sin ayuda, el préstamo rondaría 2,96 M€ con financiación del 65 % del coste [S]. La Autoridad Bancaria Europea fija dos referencias [V/D]:
+- **Preventas:** contratos por el 50 % del préstamo, con un depósito del 10 % que el comprador pierda si se retira. Serían siete u ocho de las 26 viviendas.
+- **Capital:** 25 % del valor terminado, unos 1,49 M€. El caso necesitaría 1,59 M€. Una subvención solo computa si ya está invertida o apartada.
+
+Estas referencias determinan cuánto capital consume el préstamo al banco; **no obligan a concederlo** y el banco puede exigir más.
+
+Con obra +15 % y 12 meses de retraso, el margen queda en torno al 1 %, sin contar todavía cancelaciones de preventas. **Este caso no pasaría el filtro sin una obra más barata, más capital o una ayuda concedida.**
 
 ---
 
@@ -420,12 +452,13 @@ En el caso central, el préstamo rondaría 2,96 M€ con financiación del 65 % 
 
 | Propuesta | Decisión | Motivo |
 |---|---|---|
-| Vivienda libre un 20–30 % más barata con suelo a mercado | **No** | Pérdidas en el modelo de las cuatro ciudades |
+| Vivienda libre un 20–30 % más barata con suelo a mercado | **No como modelo general** | Exige suelo muy por debajo de su valor; sin prueba de que sea repetible |
 | Plataforma nacional completa | **No ahora** | Sin cliente probado ni precisión medida |
 | Promotora propia | **No ahora** | Margen frágil y mucho capital |
 | Cooperativa en suelo de mercado | **Condicionado** | Puede acercarse al 20 %, pero traslada el riesgo al socio |
-| VPP en suelo público con ayuda | **Condicionado** | Cuadra si la ayuda se concede y la obra se contiene |
-| Informe de viabilidad de VPP en Alicante | **Sí, como prueba** | Barato de validar y con concursos reales |
+| VPP en suelo público con ayuda | **Condicionado** | Soporta incluso la obra cara si la ayuda máxima se concede y cubre la permuta |
+| VPP en suelo público sin ayuda | **Solo con precio de obra cerrado** | Margen del −4 % al 29 % según la obra |
+| Informe de viabilidad de VPP en Alicante | **Sí, como prueba** | Se puede validar sin plataforma y con concursos reales |
 
 ### Respuesta al criterio final
 
@@ -435,15 +468,15 @@ En el caso central, el préstamo rondaría 2,96 M€ con financiación del 65 % 
 | ¿Qué y cuántas viviendas? | Rabasa: más de 30 VPP según la prensa. El número exacto exige pliego y arquitecto |
 | ¿Cuánto cuesta? | Obra de 1.131 a 1.451 €/m² sobre rasante, más un sótano sin coste contrastado |
 | ¿Qué paga el comprador? | VPP: hasta 2.568 €/m² útil más IVA; unos 205.000 € por 60 m² con garaje y trastero |
-| ¿Cuánto por debajo de mercado? | **No demostrable en Alicante** hasta fijar un comparable. Con ayuda completa, un 22 % bajo el máximo legal |
+| ¿Cuánto por debajo de mercado? | **No demostrable en Alicante** hasta fijar un comparable. En suelo privado con ayuda completa, un 10–22 % bajo el máximo legal en el caso intermedio |
 | ¿Quién financia? | Banco, capital propio y ayuda pública. Ninguno está comprometido |
-| ¿Qué demanda hay? | 870 inscritos en el censo municipal; falta comprobar su solvencia |
+| ¿Qué demanda hay? | 870 inscritos en el censo municipal, frente a cientos de VPP en camino; falta comprobar su solvencia |
 | ¿Cuándo está garantizada? | Al superar las ocho puertas. Hoy, ninguna operación estudiada |
 
 ### Señales para abandonar
 - Ningún cliente paga en la fase 0.
 - El motor no distingue concursos en la fase 1.
-- Dos constructoras sitúan la obra por encima de 1.255 €/m² y no hay ayuda.
+- Dos constructoras sitúan el contrato de una promoción como Ceuta por encima de unos 113.000 € por vivienda, sótano incluido, y no hay ayuda.
 
 ### Lo que falta y quién puede resolverlo
 
@@ -451,7 +484,7 @@ En el caso central, el préstamo rondaría 2,96 M€ con financiación del 65 % 
 |---|---|
 | Pliego de Rabasa | Descarga desde la Plataforma de Contratación, que aquí no abre |
 | Coste de sótano y obra | Dos constructoras |
-| Alcance y convocatoria de la ayuda | Conselleria de Vivienda |
+| ¿Cubre el art. 38.4 del RD 326/2026 una permuta de suelo público? ¿Cuándo se convoca? | Conselleria de Vivienda |
 | Plan de 1987 aplicado a las parcelas | Arquitecto local |
 | Preventas y capital exigidos | Dos bancos |
 | Disposición a pagar | Tus entrevistas |
