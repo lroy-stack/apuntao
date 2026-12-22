@@ -1,0 +1,76 @@
+## A. Coeficientes por escenario (sin sobrecoste de torre)
+pesimista: contrata 1.700; s=0.2366; f=0.0700; a=0.3180; coste sin suelo=2.249; m+k=0.25; margen equivalente ECO (m+k+financieros/precio Valencia)=0.285
+base: contrata 1.451; s=0.1966; f=0.0480; a=0.2480; coste sin suelo=1.820; m+k=0.22; margen equivalente ECO (m+k+financieros/precio Valencia)=0.238
+optimista: contrata 1.131; s=0.1766; f=0.0333; a=0.1963; coste sin suelo=1.375; m+k=0.15; margen equivalente ECO (m+k+financieros/precio Valencia)=0.159
+
+## B. Cálculo hacia atrás
+| Ciudad | Escenario | Precio nueva | Coste sin suelo | Suelo máx. a mercado (% precio) | Suelo máx. −20 % | Suelo máx. −25 % | Suelo máx. −30 % | Rebaja de suelo para −20 / −25 / −30 % | Descuento con suelo a 0 € |
+|---|---|---|---|---|---|---|---|---|---|
+| Valencia | pesimista | 4.168 | 2.249 | 665 (16 %) | 191 | 72 | -46 | 71 % / 89 % / >100 % | 28 % |
+| Valencia | base | 4.575 | 1.820 | 1.401 (31 %) | 829 | 686 | 544 | 41 % / 51 % / 61 % | 49 % |
+| Valencia | optimista | 4.804 | 1.375 | 2.264 (47 %) | 1.581 | 1.410 | 1.240 | 30 % / 38 % / 45 % | 66 % |
+| Alicante | pesimista | 2.763 | 2.249 | -134 (-5 %) | -449 | -527 | -606 | n/a / n/a / n/a | -9 % |
+| Alicante | base | 3.806 | 1.820 | 921 (24 %) | 445 | 326 | 207 | 52 % / 65 % / 78 % | 39 % |
+| Alicante | optimista | 3.935 | 1.375 | 1.646 (42 %) | 1.087 | 947 | 808 | 34 % / 42 % / 51 % | 59 % |
+| Benidorm | pesimista | 3.845 | 2.587 | 225 (6 %) | -212 | -322 | -431 | >100 % / >100 % / >100 % | 10 % |
+| Benidorm | base | 5.075 | 2.093 | 1.495 (29 %) | 861 | 702 | 544 | 42 % / 53 % / 64 % | 47 % |
+| Benidorm | optimista | 7.091 | 1.581 | 3.716 (52 %) | 2.709 | 2.457 | 2.205 | 27 % / 34 % / 41 % | 74 % |
+| Calp | pesimista | 3.750 | 2.249 | 427 (11 %) | 0 | -106 | -213 | 100 % / >100 % / >100 % | 20 % |
+| Calp | base | 4.670 | 1.820 | 1.461 (31 %) | 877 | 731 | 585 | 40 % / 50 % / 60 % | 50 % |
+| Calp | optimista | 4.904 | 1.375 | 2.335 (48 %) | 1.638 | 1.464 | 1.289 | 30 % / 37 % / 45 % | 67 % |
+
+## C. Suelo de referencia frente al máximo admisible (escenario base)
+Valencia: suelo ref 834 (tasación municipal 2025, V-ext) -> precio mínimo 3.667 = 20 % bajo nueva; suelo máx. a −25 % = 686
+Alicante: suelo ref 1.200 (promotor en prensa, base m2 dudosa, V-ext) -> precio mínimo 4.253 = -12 % bajo nueva; suelo máx. a −25 % = 326
+Benidorm: suelo ref 583 (anuncio Poniente, D sobre V-ext) -> precio mínimo 3.616 = 29 % bajo nueva; suelo máx. a −25 % = 702
+
+## D. Palancas por separado y acumuladas (base; suelo de partida = máximo a precio de mercado)
+| Palanca | Valencia | Alicante | Benidorm | Calp |
+|---|---|---|---|---|
+| Beneficio 18 → 10 % | 9.3 % | 9.3 % | 9.3 % | 9.3 % |
+| Cooperativa: beneficio 18 → 4 % (gestora y reserva) | 15.2 % | 15.2 % | 15.2 % | 15.2 % |
+| Contrata −10 % (industrialización) | 5.1 % | 6.1 % | 5.3 % | 5.0 % |
+| Tipo de deuda 6 → 4 % | 3.5 % | 3.1 % | 3.5 % | 3.6 % |
+| Comercialización 4 → 1 % | 3.7 % | 3.7 % | 3.7 % | 3.7 % |
+| Suelo −25 % | 12.3 % | 9.7 % | 11.8 % | 12.5 % |
+| Suelo −50 % | 24.5 % | 19.4 % | 23.6 % | 25.0 % |
+| Suelo cedido (0 €) | 49.0 % | 38.7 % | 47.1 % | 50.0 % |
+| Software: contrata −3 %, comercialización −1 pt | 2.8 % | 3.1 % | 2.8 % | 2.7 % |
+| Cooperativa + contrata −5 % + comercialización 1 %, suelo a mercado | 20.0 % | 20.4 % | 20.1 % | 19.9 % |
+| Lo anterior + suelo −25 % | 30.0 % | 28.4 % | 29.7 % | 30.2 % |
+
+## E. VPP: módulo 2.568 €/m2 útil / 1,30 = 1.975 €/m2 ccc
+Valencia: módulo = 57 % bajo vivienda nueva base
+Alicante: módulo = 48 % bajo vivienda nueva base
+Benidorm: módulo = 61 % bajo vivienda nueva base
+Calp: módulo = 58 % bajo vivienda nueva base
+  suelo máx. VPP, base (contrata 1.451, 18 %): -223 €/m2; precio mínimo con suelo 0: 2.333
+  suelo máx. VPP, contrata 1.131, 18 %: 98 €/m2; precio mínimo con suelo 0: 1.818
+  suelo máx. VPP, contrata 1.131, 10 %, com. 2 %: 256 €/m2; precio mínimo con suelo 0: 1.612
+  suelo máx. VPP, contrata 1.451, 4 %, com. 1 %: 46 €/m2; precio mínimo con suelo 0: 1.915
+
+## F. Sensibilidad Valencia base: precio mínimo con suelo de mercado y con −50 %, por variable
+  contrata +10 %: +5.1 % sobre 4.575; suelo máx. 1.256 (-10 %)
+  contrata −10 %: -5.1 % sobre 4.575; suelo máx. 1.547 (+10 %)
+  beneficio +2 pt: +2.6 % sobre 4.575; suelo máx. 1.328 (-5 %)
+  beneficio −2 pt: -2.5 % sobre 4.575; suelo máx. 1.475 (+5 %)
+  tipo +2 pt: +3.5 % sobre 4.575; suelo máx. 1.306 (-7 %)
+  tipo −2 pt: -3.5 % sobre 4.575; suelo máx. 1.508 (+8 %)
+  precio −10 %: suelo máx. 1.115 (-20 %)
+
+## G. Coste para el comprador (vivienda habitual sin bonificación), 80 m2, Valencia
+  nueva 4.575 (IVA 10 % + AJD 0,1 %): 366.000 + impuestos = 402.966
+  nueva 4.575 (IVA 10 % + AJD 1,4 %): 366.000 + impuestos = 407.724
+  nueva −25 % (IVA+AJD 0,1 %): 274.500 + impuestos = 302.224
+  usada idealista 3.500 (ITP 9 %): 280.000 + impuestos = 305.200
+
+## H. Flujo mensual, 5.000 m2, Valencia base (proyecto, antes de IS)
+  mercado, suelo a máximo: beneficio tras deuda 5.751.924 € (25.1 % s/ventas); TIR proyecto 16.4 %; VAN al 12 % 1.216.538 €; capital propio máx. 7.745.432 €; ROE 74 %; TIR capital 17.5 %
+  −25 %, suelo de mercado: beneficio tras deuda 204.364 € (1.2 % s/ventas); TIR proyecto 1.6 %; VAN al 12 % -2.551.851 €; capital propio máx. 7.745.432 €; ROE 3 %; TIR capital 0.8 %
+  −25 %, suelo admisible: beneficio tras deuda 3.914.403 € (22.8 % s/ventas); TIR proyecto 18.8 %; VAN al 12 % 1.141.804 €; capital propio máx. 4.085.432 €; ROE 96 %; TIR capital 21.9 %
+
+## I. Años de renta neta: vivienda nueva de 80 m2 sin impuestos / (renta neta por persona x 2,5 [S])
+  Valencia: hogar 42.360 €; a mercado 8.6 años; a −25 % 6.5; con módulo VPP 3.7
+  Alicante: hogar 35.902 €; a mercado 8.5 años; a −25 % 6.4; con módulo VPP 4.4
+  Benidorm: hogar 32.405 €; a mercado 12.5 años; a −25 % 9.4; con módulo VPP 4.9
+  Calp: hogar 29.420 €; a mercado 12.7 años; a −25 % 9.5; con módulo VPP 5.4

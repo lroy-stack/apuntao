@@ -1,6 +1,6 @@
 # H01 · Suelo y geoespacial (informe PARCIAL)
 
-Consulta: 2026-12-20. Limitaciones de la sesión: WebFetch no resuelve catastro.hacienda.gob.es, pnoa.ign.es, dadesobertes.gva.es ni inspire-geoportal.ec.europa.eu (red bloqueada), y la búsqueda se cortó por límite de uso tras 6 consultas. Todo lo "visto" es por tanto extracto de buscador [V-ext]. No se llegó a investigar: planeamiento GVA, cartografía municipal, SEPES/EVha, ICV propio, modelo de edificios IGN, literatura académica, estadísticas de solares. Ver sección "No encontrado".
+Consulta: 2026-12-20 y 2026-12-22 (reanudación tras límite de uso). WebFetch no resuelve catastro.hacienda.gob.es, pnoa.ign.es, dadesobertes.gva.es ni inspire-geoportal.ec.europa.eu (red bloqueada): todo lo "visto" es extracto de buscador [V-ext]; ninguna página se leyó entera [V]. Segunda tanda (2026-12-22): planeamiento, SIU, cartografía municipal, suelo público, literatura y estadística. Sigue sin investigar: modelo de edificios IGN, SEPES/Casa 47, Registro (tarifa oficial), Institut Cartogràfic propio (visor). Ver sección 9.
 
 Marcas: [V] leído · [V-ext] extracto de buscador · [D] deducido · [S] supuesto.
 
@@ -30,9 +30,14 @@ Marcas: [V] leído · [V-ext] extracto de buscador · [D] deducido · [S] supues
 | CNIG/IGN PNOA-LiDAR | Cobertura nacional; 3.ª cobertura 2022-2026 especificada a 5 pts/m² | Centro de Descargas | Una presentación IDEE 2019 enlaza CC BY 3.0 ES; vigente sin verificar | Sí | No verificado | [V-ext] |
 | ICV (Institut Cartogràfic Valencià) | Cartografía y vuelos propios; BOE 2024 menciona vuelo ICV 2024 aportado al IGN | No verificado | ICV recomienda CC BY 4.0 por defecto para sus publicaciones | No verificado | No verificado | [V-ext] |
 | Registro de la Propiedad (nota simple) | Titular, cargas, descripción registral | Portal registradores.org / presencial | Publicidad formal con interés legítimo acreditado (art. 221 LH, 332 RH) | No de forma legítima en masa [D] | 9,02 EUR/finca (blog Bankinter, dic 2024, no oficial) | [V-ext] |
-| Planeamiento GVA / SIU Ministerio | no verificado | no verificado | no verificado | no verificado | no verificado | NO ENCONTRADO |
-| Cartografía municipal (4 ciudades) | no verificado | no verificado | no verificado | no verificado | no verificado | NO ENCONTRADO |
-| Suelo público (SEPES/Casa 47, EVha, municipal) | no verificado | no verificado | no verificado | no verificado | no verificado | NO ENCONTRADO |
+| Planeamiento urbanístico CV: clasificación urbanística (datos.gob.es, dataset a10002983) | Capa de clasificación/calificación a partir de planes aprobados por Comisiones Territoriales (Decreto 74/2016), escalas 1:500-1:25000; clasificación y calificación en una sola cobertura, distinguidas por campos; el catálogo advierte que la información jurídica oficial está en los documentos de planeamiento | Capa (endpoint WMS/WFS no localizado) | No verificada | Parcial [D] | No verificado | [V-ext] |
+| SIU Ministerio de Vivienda (siu.vivienda.es; datos.gob.es e05233601) | Datos gráficos de clases de suelo, ámbitos de desarrollo y grado de desarrollo; SIOSE, CORINE; descargables gráfico y alfanumérico según comentario 2024 | Visor + descarga | No verificada | Parcial; vigencia/actualización sin verificar (fuentes de 2008-2010) | No verificado | [V-ext] |
+| València: datos abiertos (opendata.vlci.valencia.es) | Capas PGOU - Calificaciones (WMS), última actualización citada dic 2019; Geoportal municipal | WMS/descarga | No verificada | Sí [D] | No verificado | [V-ext] |
+| Calpe: geoportal municipal | Información geográfica municipal consultable y descargable | Visor | No verificada | No verificado | No verificado | [V-ext] |
+| Benidorm | Documentos de planeamiento en contenidos.benidorm.org; sin evidencia de visor de datos abiertos | PDF | n/d | No | n/d | [V-ext] |
+| Alicante | Normativa urbanística en w3.alicante.es/urbanismo; sin evidencia de visor abierto | PDF | n/d | No | n/d | [V-ext] |
+| EVha (suelo público autonómico) | Parcelas propias cedidas a promotores (derecho de superficie) en concursos del Plan Vive; p. ej. 17 parcelas en tres lotes, ~151 M EUR, ~1.100 viviendas de alquiler (prensa regional) | Prensa; inventario oficial no localizado | n/d | No (inventario no localizado) | n/d | [V-ext] |
+| SEPES/Casa 47 | no investigado | n/d | n/d | n/d | n/d | NO ENCONTRADO |
 | Modelo de edificios IGN | no verificado | no verificado | no verificado | no verificado | no verificado | NO ENCONTRADO |
 
 ### 2.2 Observaciones
@@ -87,7 +92,14 @@ Los pesos son hipótesis [S]; deben calibrarse con operaciones reales. Estructur
 - Licencia Catastro: ver discrepancia; riesgo de redistribución sin transformar [V-ext].
 
 ## 7. Estadísticas de solares vacantes
-No se encontró ninguna estadística oficial ni estudio para Benidorm, Calpe, Alicante o Valencia (no se llegó a buscar). No se aporta cifra.
+Hallado (prensa regional que cita Catastro Urbano 2.º trim. 2026, no cifra oficial leída en origen) [V-ext]: Comunitat Valenciana, 30,67 % de superficie urbana sin edificar (325.113.741 m2); València, 4.895 parcelas sin edificar (17,9 % de su superficie urbana); Alicante, 24,2 % del suelo urbano sin ejecutar y 9,53 millones de m2 urbanos sin edificar. Benidorm y Calpe: no se hallaron cifras. La misma fuente advierte que parcela urbana sin edificar no equivale a lista para construir ni a uso residencial. Existen informes VisualUrb (València abr 2024, Alicante may 2024) con desglose por uso; tablas no leídas. Son cifras de categoría B (catastral), no de A, C ni D [D]. Las cifras de la prensa deben contrastarse con el Catastro antes de usarse.
+
+### Literatura y productos (sección 4)
+- Universidad de Zaragoza (zaguan.unizar.es/record/125224): Catastro + nubes LiDAR para huella, altura y volumen de edificios a intervalos decenales y análisis de expansión y densificación [V-ext].
+- TFM UPV (riunet.upv.es/handle/10251/86253): método semiautomático para detectar incidencias catastrales en Alboraia con PNOA y Catastro [V-ext].
+- USAL (gredos.usal.es/handle/10366/158851): LiDAR de baja densidad del IGN (0,5-14 pts/m2) sirve para caracterizar geométricamente el entorno urbano [V-ext].
+- Comunidad de Madrid (memoria urbanística 2016): parcelas vacantes y ocupadas por fotointerpretación asociada a Catastro [V-ext].
+- No se halló trabajo que combine Catastro + LiDAR + edificabilidad de planeamiento para infrautilización; no se afirma que no exista.
 
 ## 8. Hallazgos
 
@@ -106,12 +118,20 @@ No se encontró ninguna estadística oficial ni estudio para Benidorm, Calpe, Al
 | H01-11 | Licencia PNOA-LiDAR citada como CC BY 3.0 ES en presentación IDEE 2019; vigente por verificar | V-ext | https://idee.es/resources/presentaciones/JIIDE19/dia_24/AUDITORIO_PRINCIPAL/1.Sesion_1_Nuevos_Desarrollos/2_MapaLidar_JIIDE2019.pdf | 2019 | 2026-12-20 |
 | H01-12 | Publicidad registral requiere interés legítimo acreditado (arts. 221 LH, 332 RH); registrador puede denegar | V-ext | https://www.boe.es/boe/dias/2026/01/05/pdfs/BOE-A-2026-294.pdf | 2026-01-05 | 2026-12-20 |
 | H01-13 | Nota simple 9,02 EUR/finca según blog (no oficial) | V-ext | https://www.bankinter.com/blog/finanzas-personales/nota-simple-registro-propiedad | 2024-12 | 2026-12-20 |
+| H01-15 | Capa de clasificación urbanística de la CV (Decreto 74/2016), 1:500-1:25000; información jurídica oficial en los documentos de planeamiento | V-ext | https://datos.gob.es/es/catalogo/a10002983-planeamiento-urbanistico-de-la-comunitat-valenciana-clasificacion-urbanistica | n/d | 2026-12-22 |
+| H01-16 | València publica PGOU - Calificaciones en WMS (act. dic 2019) | V-ext | https://opendata.vlci.valencia.es/en/dataset/pgou-calificacions/resource/b280c774-8c00-4844-9acc-2fd4d52028ab | 2019 | 2026-12-22 |
+| H01-17 | SIU: datos gráficos de clases de suelo y ámbitos de desarrollo, con colaboración autonómica | V-ext | https://datos.gob.es/es/catalogo/e05233601-siu-datos-graficos | n/d | 2026-12-22 |
+| H01-18 | CV: 30,67 % de suelo urbano sin edificar; València 4.895 parcelas; Alicante 24,2 % (Catastro Urbano 2T 2026 según prensa) | V-ext | https://alicanteplaza.es/alicanteplaza/plaza-inmobiliaria-alicante/la-comunitat-valenciana-tiene-un-tercio-de-su-suelo-urbano-sin-edificar | 2026 | 2026-12-22 |
+| H01-19 | EVha: concurso de 17 parcelas propias en 3 lotes (~151 M EUR, ~1.100 viviendas alquiler) mediante cesión en derecho de superficie | V-ext | https://alicanteplaza.es/alicanteplaza/elconselllicitaelconcursoparacedersueloapromotoresyconstruir1100viviendasenalquiler | n/d | 2026-12-22 |
+| H01-20 | Zaragoza: Catastro + LiDAR para huella/altura/volumen y densificación | V-ext | https://zaguan.unizar.es/record/125224/files/texto_completo.pdf | n/d | 2026-12-22 |
+| H01-21 | TFM UPV Alboraia: detección semiautomática de incidencias catastrales con PNOA+Catastro | V-ext | https://riunet.upv.es/handle/10251/86253 | n/d | 2026-12-22 |
 | H01-14 | Cruzar A/B/C/D exige personas y consultas en C y D; A y B son automatizables | D | n/a | n/a | 2026-12-20 |
 
 ## 9. Lo que no se encontró (no investigado o inaccesible)
-- Visor/servicio de planeamiento de GVA y SIU del Ministerio (búsqueda fallida por límite de uso).
-- Cartografía y datos abiertos de Benidorm, Calpe, Alicante, Valencia.
-- Inventarios de suelo público (SEPES/Casa 47, EVha, municipales).
+- Endpoint WMS/WFS y licencia de la capa de planeamiento de la GVA y del SIU; el visor de planeamiento de la GVA no apareció como tal.
+- Visor de datos abiertos de Benidorm y Alicante; licencias de València y Calpe.
+- Inventario oficial de suelo público (EVha solo por prensa); SEPES/Casa 47 y suelo municipal no investigados.
+- Edificabilidad por parcela como dato abierto: no localizada; la capa hallada es de clasificación/calificación.
 - Modelo de edificios del IGN; cobertura LiDAR en Alicante; fechas exactas de 3.ª cobertura en CV.
 - Literatura académica y productos sobre detección con Catastro+LiDAR+planeamiento.
 - Estadísticas de solares vacantes en las cuatro ciudades.
@@ -124,4 +144,5 @@ No se encontró ninguna estadística oficial ni estudio para Benidorm, Calpe, Al
 3. ¿Qué cobertura y año de LiDAR hay en Benidorm y Calpe (Alicante)?
 4. ¿Qué base jurídica RGPD permitiría cruzar titular y parcela para prospección? ¿Basta la vía de contacto previo a través de agentes?
 5. ¿Qué tasa de discordancia hay entre "vacía física" y "sin construcción catastral" en una muestra real?
-6. Autorizar a H01 a seguir con dominios oficiales desbloqueados para completar el informe.
+6. Autorizar a H01 a seguir con dominios oficiales desbloqueados para completar el informe (catastro, ign, dadesobertes.gva.es, siu.vivienda.es).
+7. ¿Qué parte de la edificabilidad por parcela de las cuatro ciudades solo existe en PDF de normativa? Condiciona el scoring.

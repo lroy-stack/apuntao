@@ -1,6 +1,6 @@
 # H03 · Diseño generativo, herramientas, construcción industrializada y costes (informe PARCIAL)
 
-Consulta: 2026-12-20. Estado: **incompleto**. La red bloqueó WebFetch en todos los dominios probados (observa.webs.upv.es, testfit.io, docs.finch3d.com, constructiondive.com: ENOTFOUND) y el cupo de WebSearch se agotó tras 8 búsquedas (reinicia 01:30 UTC). Todo lo que sigue procede de **extractos del buscador [V-ext]**, no de páginas leídas. No he usado memoria para precios, productos ni cifras. Las secciones 2 y 3 no se investigaron y el punto 5 solo en parte.
+Consulta: 2026-12-20 y reanudación 2026-12-22. Estado: **parcial, ampliado el 22-12** (ver secciones marcadas 'Actualización 22-12'). La red bloqueó WebFetch en todos los dominios probados (observa.webs.upv.es, testfit.io, docs.finch3d.com, constructiondive.com: ENOTFOUND) y el cupo de WebSearch se agotó tras 8 búsquedas (reinicia 01:30 UTC). Todo lo que sigue procede de **extractos del buscador [V-ext]**, no de páginas leídas. No he usado memoria para precios, productos ni cifras. Tras la reanudación se añadieron licencias, literatura de cumplimiento, MBE/PEC 2026, concursos españoles, márgenes y TestFit; siguen sin verificarse en página [V].
 
 ## 1. Resumen
 - Precios de TestFit, Forma, Archistar y Finch: hay cifras públicas, pero las fuentes discrepan y ninguna pudo verificarse en página [V-ext].
@@ -16,7 +16,7 @@ Consulta: 2026-12-20. Estado: **incompleto**. La red bloqueó WebFetch en todos 
 
 | Producto | Qué genera | IFC/editable | Precio público (extracto) | Clientes | Ahorro/uso real | Marca |
 |---|---|---|---|---|---|---|
-| TestFit | No verificado en esta sesión | No verificado | Site Solver ~8.000–10.000 $/año; Portfolio ~15.000 $/año; Parking Solver ~175–250 $/mes. Las fuentes discrepan y los precios cambiaron en 2026; Capterra habla de "por usuario" | No hallado | No hallado | [V-ext] |
+| TestFit | Plantas/masas, mezcla de unidades y cuenta de resultados en vivo | Revit add-in, DXF, SKP, glTF, CSV; IFC no aparece [V-ext] | Site Solver ~8.000–10.000 $/año; Portfolio ~15.000 $/año; Parking Solver ~175–250 $/mes. Las fuentes discrepan y los precios cambiaron en 2026; Capterra habla de "por usuario" | Ware Malcomb, BSB (fabricante) | Fabricante: 1/3 del tiempo (Ware Malcomb), -75 % ciclo (BSB), 16,7 h por estudio (encuesta propia 2026); sin auditoría independiente | [V-ext] https://www.testfit.io/rtc/testimonials |
 | Autodesk Forma (ex Spacemaker) | No verificado | No verificado | Página UE de Autodesk: 212 €/mes, 1.694 €/año, 5.089 €/3 años (extracto; otros campos de precio sin renderizar). TrustRadius da cifras distintas, probablemente de otro producto | No hallado | No hallado | [V-ext] |
 | Archistar | Diseño generativo 3D contextual, análisis de parcela y normas, eCheck/AI PreCheck de planos contra zonificación; el fabricante dice "1000s de diseños conformes"; adoptado en "más de 25 ciudades" (fabricante) | No verificado | Contratos anuales; Krowdbase/Capterra: desde 95 $/mes; TechReviewer: 95/345/595 AUD/mes; sin precio oficial claro | Administraciones locales (afirmación del fabricante) | Solo fabricante | [V-ext] |
 | Finch 3D | Plantas de unidades y masas con editor; el fabricante dice que genera plantas amuebladas y etiquetadas dentro de Revit; descarga BIM nativo de Revit | Revit sí (fabricante). IFC no verificado | Free / Basic 49 €/mes / Enterprise ~400–1.000 €/mes (terceros discrepan; no claro qué nivel permite exportar BIM) | Autodesk publica un caso de cliente (no leído) | No hallado | [V-ext] |
@@ -24,11 +24,22 @@ Consulta: 2026-12-20. Estado: **incompleto**. La red bloqueó WebFetch en todos 
 
 Nota: "precio por producto" y "ahorro" por el fabricante no son independientes. No se halló ningún estudio independiente de ahorro de ninguna de estas herramientas.
 
-## 3. Herramientas para construir uno propio
-No investigado (cupo agotado). Pendiente: licencias de IfcOpenShell (LGPL declarada por el proyecto, a comprobar en página), That Open/IFC.js, Blender+Geometry Nodes, Revit API (requiere Revit/Windows, a comprobar), Rhino.Compute, Speckle, Unreal; ejecución sin interfaz; generación vs visualización. Todo [S] hasta verificarlo.
+## 3. Herramientas para construir uno propio (Actualización 22-12)
+| Herramienta | Licencia | Headless | Genera o visualiza | Marca |
+|---|---|---|---|---|
+| IFC / IfcOpenShell | Núcleo LGPL-3.0-or-later, incluido el paquete Python; una wiki indica LGPL+GPL-3.0 (Bonsai/Blender es otra parte; revisar) | No confirmado en las fuentes | Crea y lee IFC (afirmación de proyecto, no leída) | [V-ext] https://wiki.osarch.org/ifcopenshell/ |
+| Rhino developer tools / Rhino.Compute | Licencia MIT para herramientas de desarrollador de Rhino; Rhino.Compute no confirmado; Rhino en sí es comercial [S] | No confirmado | No confirmado | [V-ext] https://developer.rhino3d.com/license/ |
+| That Open (IFC.js), Speckle, Blender+Geometry Nodes, Revit API, Unreal | **No hallado** | | | Pendiente |
 
-## 4. Plantas residenciales: literatura y normativa
-No investigado. [D] sin fuente: cumplir CTE DB-SUA (accesibilidad), DB-SI (incendio), normas de habitabilidad de la Comunitat Valenciana y de diseño de vivienda exige verificación de varias reglas geométricas coordinadas; no hay evidencia hallada de que un algoritmo lo haga sin revisión de arquitecto. Debe tratarse como hipótesis a validar con literatura (layout generation, Wu et al., HouseGAN y posteriores: no leídos).
+## 4. Plantas residenciales: literatura y normativa (Actualización 22-12)
+| Hallazgo | Marca |
+|---|---|
+| Revisión en Automation in Construction (copia eScholarship, UC Berkeley) clasifica la generación de plantas en bottom-up, top-down y referencial; no se vio su sección de cumplimiento | [V-ext] https://escholarship.org/content/qt42d0s4v3/qt42d0s4v3.pdf |
+| Preprint arXiv sobre verificación automática de planos residenciales (solo referencias visibles) | [V-ext] https://arxiv.org/pdf/2607.00015 |
+| FloorGen declara que su comprobación IRC es una primera pasada, no una revisión de permiso, y no comprueba enmiendas locales (retranqueos, evacuación, escaleras, alturas) | [V-ext] https://www.producthunt.com/posts/floorgen |
+| Tesis CodeCheck (2025): solo Nueva York; ampliar a otras jurisdicciones es trabajo futuro | [V-ext] https://www.academia.edu/144401193/CodeCheck_Accelerating_Architectural_Workflows_Through_Automated_Code_Compliance |
+| Patentes de verificación por IA: la variación entre jurisdicciones complica el cumplimiento | [V-ext] https://patents.google.com/patent/US11714940 |
+| Inferencia [D]: la evidencia hallada son verificadores parciales, no generadores que garanticen CTE DB-SUA/DB-SI y habitabilidad valenciana. Que un algoritmo cumpla sin arquitecto no está respaldado; se requiere revisión técnica y visado/licencia | [D] |
 
 ## 5. Construcción industrializada (España y fuera)
 
@@ -43,7 +54,7 @@ No investigado. [D] sin fuente: cumplir CTE DB-SUA (accesibilidad), DB-SI (incen
 | Informes a consultar | UPF-BSM 2025 "impactos construcción industrializada"; Alimarket 2026; PERTE Vivienda (Moncloa) | Solo títulos [V-ext] |
 | Katerra (EE. UU.) | Quiebra 7 jun. 2021 tras gastar >2.000 M$ en ~6 años; SoftBank invirtió 2.000 M$ (2018–2020); sin nueva inyección no pudo avalar sus obras (Axios); críticos señalan expansión vertical y demanda inestable para las fábricas | ConstructionDive, Architect, Axios [V-ext] |
 
-Empresas españolas activas, cierres españoles y ahorro independiente por m²: **no hallados**.
+Actualización 22-12, concursos en España [V-ext, Alimarket, fechas no verificadas salvo Cunovesa]: Modultec (Asturias, grupo Imasa) entró en concurso y luego lo superó (https://www.alimarket.es/construccion/noticia/215632/modultec-supera-concurso); Smartliving Barcelona declarada en concurso sin masa (https://www.alimarket.es/construccion/noticia_amp/402768/la-especialista-en-construccion-modular-industrializada-smartliving-entra-en-concurso); PMP negocia su continuidad (https://www.alimarket.es/construccion/noticia_amp/435409/la-especialista-en-viviendas-industrializadas-pmp-negocia-para-garantizar-su-continuidad). Empresas activas con coste/m² propio y ahorro independiente: **no hallados**.
 
 ## 6. Costes de construcción residencial en la Comunitat Valenciana
 
@@ -57,8 +68,9 @@ Empresas españolas activas, cierres españoles y ahorro independiente por m²: 
 | Efecto DANA | +100 €/m² desde las inundaciones (Vozpópuli); 780→880 €/m² (oct. 2024 a ago.), magnitud no aclarada | [V-ext] |
 | OCU 2026 | 890–1.260 (unidad poco clara) para edificio entre medianeras | [V-ext, dudoso] |
 | Generador CYPE | Sin cifra para Valencia; depende de las variables | [V-ext] |
-| Márgenes de constructora | Solo los coeficientes legales/convencionales GG 13 % y BI 6 % | [V-ext]; márgenes reales (INE, balances): no hallados |
-| Índices INE/Ministerio | No consultados | |
+| PEC IVE 2026 plurifamiliar | 1.131 €/m² construido (jun. 2026) = MBE×1,19, lo que implica MBE ≈ 950 €/m² [D] | Informe UPV vía extracto [V-ext] |
+| Márgenes de constructora | Coeficientes GG 13 % + BI 6 %. Margen EBITDA de la construcción: OHLA 7,0 % (2025), Sacyr 4,9 % (1T 2025); son grandes grupos, no promotoras residenciales | [V-ext] OHLA/Sacyr; la media sectorial no se halló |
+| Índices INE/Ministerio | INE publica índices de materiales y mano de obra (sin cifra 2026 obtenida); el índice del extracto con +5,8 % es de Portugal y no aplica | [V-ext] |
 
 Distinción: PEM (sin GG ni BI) ≈ 888 €/m²; contrata ≈ 888×1,19 ≈ 1.057 €/m² [D, jun. 2024]; coste total del promotor suma además honorarios, licencias, seguros y financiación [S: típicamente +15–25 %, sin fuente].
 
@@ -79,12 +91,18 @@ Distinción: PEM (sin GG ni BI) ≈ 888 €/m²; contrata ≈ 888×1,19 ≈ 1.05
 | H03-09 | DANA: +100 €/m² en coste de construcción | V-ext | https://www.vozpopuli.com/espana/comunidad-valenciana/el-coste-de-la-construccion-sube-100-euros-por-metro-cuadrado-desde-las-inundaciones-en-valencia.html | n/d | 2026-12-20 |
 | H03-10 | Industrializado ~1.100 €/m²; 80 viv. 20→14 meses | V-ext | https://www.tinsa.es/blog/arquitectura/la-vivienda-industrializada-reclama-su-lugar-en-el-real-estate | n/d | 2026-12-20 |
 | H03-11 | Coste directo industrializado no siempre inferior | V-ext | https://www.bbva.com/es/empresas/construccion-industrializada-el-cambio-estructural-que-el-sector-ya-no-puede-aplazar/ | n/d | 2026-12-20 |
+| H03-13 | IfcOpenShell LGPL-3.0+ | V-ext | https://wiki.osarch.org/ifcopenshell/ | n/d | 2026-12-22 |
+| H03-14 | PEC IVE 2026 = 1.131 €/m², MBE×1,19 | V-ext | https://observa.webs.upv.es/wp-content/uploads/2026/08/Informe_impacto_costes_construccion_en_VPP_GVA.pdf | 2026 | 2026-12-22 |
+| H03-15 | TestFit exporta Revit/DXF/SKP/glTF/CSV; ahorros según fabricante | V-ext | https://www.testfit.io/rtc/testimonials | 2026 | 2026-12-22 |
+| H03-16 | Smartliving, Modultec, PMP: concursos en industrializada | V-ext | https://www.alimarket.es/construccion/noticia_amp/402768/la-especialista-en-construccion-modular-industrializada-smartliving-entra-en-concurso | n/d | 2026-12-22 |
+| H03-17 | Margen construcción OHLA 7,0 % (2025), Sacyr 4,9 % | V-ext | https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ohla-regresa-al-beneficio-y-dispara-un-364-su-n-894177 | 2026 | 2026-12-22 |
+| H03-18 | Verificadores de planos son parciales y locales | V-ext | https://www.producthunt.com/posts/floorgen | n/d | 2026-12-22 |
 | H03-12 | Ahorro de diseño+construcción ≈ 2–6 pp del precio de venta | D/S | n/a | n/a | 2026-12-20 |
 
 ## 9. Lo que no se encontró
 - Páginas leídas [V]: ninguna (red bloqueada; hay que permitir en la red de la sesión testfit.io, docs.finch3d.com, observa.webs.upv.es, constructiondive.com y similares).
 - Hypar, Parafin, Giraffe, Deepblocks y herramientas europeas; clientes declarados y ahorro independiente de todos.
-- Sección 3 completa (licencias, ejecución headless) y sección 4 (literatura de layout generation).
+- Licencias de That Open, Speckle, Blender, Revit API y Unreal; ejecución headless de todas; estudios académicos de layout generation leídos (solo títulos).
 - Empresas modulares españolas con coste por m² y cierres españoles; Alimarket/UPF-BSM no leídos.
 - Márgenes reales de constructora; índices INE/Ministerio; tabla IVE 2025–2026 oficial; módulos de colegios de arquitectos.
 
