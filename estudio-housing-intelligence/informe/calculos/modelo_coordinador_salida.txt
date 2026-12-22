@@ -1,0 +1,102 @@
+## 1. Precio máximo de una vivienda protegida con anejos (módulo 2.568)
+  45 m2 útiles: vivienda 115.560 + garaje 38.520 + trastero 12.326 = 166.406
+  60 m2 útiles: vivienda 154.080 + garaje 38.520 + trastero 12.326 = 204.926
+  75 m2 útiles: vivienda 192.600 + garaje 38.520 + trastero 12.326 = 243.446
+  90 m2 útiles: vivienda 231.120 + garaje 38.520 + trastero 12.326 = 281.966
+  módulo en m2 ccc: 1.975 (con 1,25: 2.054; con el coeficiente 0,75 del art. 38: 1.926)
+
+## 2. Rebaja del módulo VPP frente a cada referencia de Alicante (EUR/m2; superficies no homogéneas)
+  Brains, obra nueva ofertada 3.806: -48,1 %
+  Notariado, nueva (sin confirmar) 2.763: -28,5 %
+  idealista, oferta general 2.740: -27,9 %
+  Housfy, obra nueva 2.570: -23,1 %
+  Notariado, general 1.982: -0,3 %
+  Soc. Tasación, obra nueva 1.859: 6,3 %
+
+## 3. Suelo pagado o pedido por vivienda en operaciones públicas de VPP
+  Alicante, c/ Ceuta 5 (adjudicada): 562.282 / 32 = 17.571 por vivienda
+  Gandia, Montdúver 58 (adjudicada): 1.650.382 / 70 = 23.577 por vivienda
+  Sant Joan d'Alacant, 3 parcelas (adjudicada): 3.100.000 / 126 = 24.603 por vivienda
+  San Vicente, 4 parcelas (en licitación): 1.622.761 / 80 = 20.285 por vivienda
+  Alicante, Rabasa, 2 parcelas (en licitación): 642.994 / 30 = 21.433 por vivienda
+  València, permuta Domio (discutida): 7.980.008 / 206 = 38.738 por vivienda
+  Comprobación Ceuta: 562.282,21 / 234,7 m2 útiles = 2.396 por m2 útil (módulo anterior: 2.400)
+
+## 4. Caso tipo Ceuta: 32 viviendas, 6 (234,7 m2) entregadas; 26 plazas y 26 trasteros
+   S: 24 viviendas de 62 m2 y 2 de 45 m2 útiles en venta
+| Escenario | Ingresos | Obra | Beneficio | Margen | Margen sin vender anejos | Margen con obra +15 % | Margen con módulo 2.400 |
+|---|---|---|---|---|---|---|---|
+| favorable | 5.374.310 | 3.180.013 | 1.545.256 | 28,8 % | 6,0 % | 18,3 % | 23,9 % |
+| central | 5.374.310 | 3.600.838 | 821.005 | 15,3 % | -11,5 % | 2,9 % | 9,5 % |
+| adverso | 5.374.310 | 4.214.896 | -219.816 | -4,1 % | -36,9 % | -19,2 % | -11,1 % |
+  Sin sótano (posible reducción, DA 9.ª Ley 6/2026): favorable 21,0 %; central 8,3 %; adverso -11,7 %
+  PEC sobre rasante que deja un 15 % de margen (resto central): 1.255 EUR/m2 ccc
+  PEC de beneficio cero: 1.534 EUR/m2 ccc
+
+## 5. Financiación del caso tipo (central)
+  coste sin suelo 4.553.306; préstamo al 65 % (V-ext, banca 60-70 %) 2.959.649; capital 1.593.657
+  preventas para la vía a) de la EBA (V: precio vendido >= 50 % del préstamo): 1.479.824 = 27,5 % de las ventas, ~7.2 de 26 viviendas
+  capital para la vía b) de la EBA (V: 25 % del valor terminado): 1.494.255
+  prueba conjunta: obra +15 % y 12 meses más de financiación (S: +3 % s/obra): margen 1,4 %
+
+## 6. Venta libre, cálculo hacia atrás con sótano incluido (80 m2 ccc por vivienda, 1 plaza y 1 trastero)
+   Contrata 1.451 sobre rasante (V-ext), Benidorm x1,15 (S); sótano 700; anejos vendidos en 20.000 (S); beneficio 18 %, com. 4 %, suelo con gastos 24,8 % (H04)
+| Ciudad | Precio | Suelo máx. a mercado | a −20 % | a −25 % | a −30 % | Recorte de suelo −20/−25/−30 % | Beneficio con suelo de mercado y −25 % |
+|---|---|---|---|---|---|---|---|
+| València | 4.575 | 1.241 | 638 | 487 | 336 | 49/61/73 | -8,0 % |
+| Alicante (Brains) | 3.806 | 760 | 253 | 127 | -0 | 67/83/>100 | -8,0 % |
+| Alicante (Notariado, sin confirmar) | 2.763 | 109 | -268 | -362 | -456 | >100/>100/>100 | -8,0 % |
+| Benidorm | 5.075 | 1.335 | 669 | 503 | 336 | 50/62/75 | -8,0 % |
+| Calp | 4.670 | 1.300 | 685 | 532 | 378 | 47/59/71 | -8,0 % |
+
+## 7. Esfuerzo: hogar con la renta media por hogar (INE, V) y vivienda VPP de 60 m2 con anejos
+  precio 204.926; entrada del 20 % 40.985; cuota a 30 años al 3,5 % (S) 736/mes = renta neta de 29.447 al año para no pasar del 30 %
+
+## 8. VPP de venta con protección permanente y ayuda estatal (V: RD 326/2026, art. 55: hasta 600 EUR/m2 útil, máx. 85 m2 y 55 % de la inversión)
+   Vivienda tipo de 75 m2 útiles con plaza y trastero; margen objetivo 15 % (S); gastos de compra del suelo 3 % (S)
+| Escenario | Suelo máx. sin ayuda (EUR/viv.) | Suelo máx. con ayuda plena | Tope legal art. 38 (15 %) | Precio mínimo EUR/m2 útil sin ayuda, suelo 20.000 | con ayuda plena | con media ayuda |
+|---|---|---|---|---|---|---|
+| favorable | 48.500 | 92.189 | 36.517 | 2.197 | 1.629 | 1.913 |
+| central | 19.760 | 63.449 | 36.517 | 2.571 | 1.996 | 2.283 |
+| adverso | -21.642 | 22.047 | 36.517 | 3.123 | 2.541 | 2.832 |
+  Con ayuda plena, el precio mínimo central queda -22,3 % respecto al módulo.
+  IVA: 4 % en vez de 10 % con calificación permanente (V: RDL 29/2026, desde 1-12-2026): el comprador paga -5,5 %
+
+## 9. ¿Cuándo una plaza de garaje VPP pierde dinero? (central)
+  Por encima de 1.020 EUR/m2 de sótano (beneficio cero)
+
+## 10. Flujo mensual del caso tipo Ceuta, sin deuda (S: 12 meses previos, 24 de obra; 10 % cobrado a cuenta durante la obra y 90 % en el mes 37)
+   S: 40 % de los indirectos antes de la obra; coste comercial al cobrar. Sin coste financiero, que aquí recoge la tasa. Antes de Sociedades
+| Caso | Beneficio antes de financiación | TIR anual del proyecto | VAN al 10 % | Caja máxima necesaria |
+|---|---|---|---|---|
+| optimista | 1.636.681 | 38,5 % | 927.990 | 3.127.645 |
+| base | 990.964 | 20,4 % | 386.879 | 3.724.993 |
+| pesimista | 86.185 | 1,5 % | -372.844 | 4.581.403 |
+| base, obra +15 % y 12 meses de retraso | 353.616 | 4,5 % | -316.156 | 4.362.341 |
+
+## 11. Vivienda libre con precios de suelo observados (H04, V-ext, un solo dato por ciudad). Mismos supuestos que la sección 6
+| Ciudad | Suelo observado EUR/m2 techo | Suelo residual del modelo | Rebaja posible con 18 % de beneficio | Beneficio con −20 % | con −25 % |
+|---|---|---|---|---|---|
+| València | 834 | 1.241 | 13,5 % | 11,7 % | 6,0 % |
+| Benidorm | 583 | 1.335 | 22,6 % | 20,5 % | 15,5 % |
+| Alicante (precio alto) | 1200 | 760 | -17,3 % | -18,4 % | -26,0 % |
+| Alicante (precio bajo) | 1200 | 109 | -58,0 % | -58,0 % | -68,3 % |
+
+## 12. Precio mínimo con ayuda plena (600, art. 55) según el suelo privado, vivienda de 75 m2
+   Tope legal: 36.517 con anejos al 60 %; 44.779 si los anejos se valoran a 1,25 veces el precio máximo (lectura del art. 38.7)
+| Suelo por vivienda | favorable | central | adverso |
+|---|---|---|---|
+| 20.000 | -36,6 % | -22,3 % | -1,1 % |
+| 36.517 | -28,2 % | -13,8 % | 7,5 % |
+| 44.779 | -24,0 % | -9,6 % | 11,8 % |
+
+## 13. Caso Ceuta con ayuda de suelo público (V: RD 326/2026, art. 38.4: hasta 500 EUR/m2 útil en las viviendas de venta). Encaje de la permuta sin confirmar
+  favorable: margen 28,8 % -> 43,4 % (ayuda 789.000)
+  central: margen 15,3 % -> 30,0 % (ayuda 789.000)
+  adverso: margen -4,1 % -> 10,6 % (ayuda 789.000)
+
+## 14. Sensibilidad del caso Ceuta al sótano (resto central)
+  sótano 550: margen 18,5 %; umbral de obra sobre rasante para 15 %: 1.315; contrata total 3.612.945 = 112.905 por vivienda
+  sótano 700: margen 15,3 %; umbral de obra sobre rasante para 15 %: 1.255; contrata total 3.612.945 = 112.905 por vivienda
+  sótano 850: margen 12,1 %; umbral de obra sobre rasante para 15 %: 1.196; contrata total 3.612.945 = 112.905 por vivienda
+  sótano 1000: margen 8,9 %; umbral de obra sobre rasante para 15 %: 1.136; contrata total 3.612.945 = 112.905 por vivienda
